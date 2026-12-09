@@ -2,7 +2,7 @@
 
 My 12-month plan to become a junior **Application Security (AppSec)** engineer, with a path toward **DevSecOps**.
 
-> Started: `YYYY-MM-DD`
+> Started: `2026-12-9`
 > Goal: be job-ready for a junior AppSec / security role in 12 months.
 
 ---
